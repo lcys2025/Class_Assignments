@@ -1,0 +1,32 @@
+ERB
+20250704
+INFO:
+Computer Name: Win10 ENG
+Computer Password: (no password needed)
+
+ERB Channel System
+SW: 
+噢易維護系統- 咨詢安全版 by OS-easy Group Holding Ltd.
+
+Course Number: PE076DS10
+Class Number: 10
+
+Student Number: 24
+
+Assignment submission:-
+Sign Up:
+https://scope.krystal.education/invite/course/686728ee46a25b1f6d87ec09
+https://scope.krystal.education/signup?invite-link=686728ee46a25b1f6d87ec09
+Login URL:
+https://scope.krystal.education
+
+
+const three = 3;
+const four = 4;
+console.log(three * four); // Output: 12
+
+const three = 3;
+const four = 4;
+console.log(three + four); // Output: 7
+
+

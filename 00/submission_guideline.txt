@@ -1,0 +1,13 @@
+
+Assignment Submission Guideline 
+
+For each submission, please include the following information in BOTH the file name and the text:
+   1. Course Code
+   2. English Full Name
+   3. Class Number
+   4. Assignment Number
+
+The standard naming format should be as follow:
+PE076DS10_ChanTaiMan_18_Assignment01 
+
+*** File extension of txt, js or zip are accepted.
